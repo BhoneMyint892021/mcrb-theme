@@ -1,0 +1,17 @@
+/*
+Theme Name:        MCRB
+Theme URI:         https://motorcyclerentalbangkok.com/
+Description:       Lightweight classic theme for Motorcycle Rental Bangkok (MCRB), built from the MRB theme. No page builder. Works with Rank Math and TranslatePress (English + Thai).
+Version:           0.9.46
+Requires at least: 6.3
+Requires PHP:      7.4
+Author:            BKK French Touch
+Text Domain:       mcrb
+License:           GPL-2.0-or-later
+License URI:       https://www.gnu.org/licenses/gpl-2.0.html
+*/
+
+/*
+ * The real styles will live in assets/css/main.css (as on MRB). This file
+ * only holds the theme header that WordPress needs to recognise the theme.
+ */
